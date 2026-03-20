@@ -5,7 +5,7 @@ import QuotePage from "../PageObjectModel/quote.page"
 
 const BASE_URL = "http://49.249.28.218:8081/TestServer/Build/Small_CRM"
 
-test('crm - register, login, request a quote and logout', async ({ page }) => {
+test('request a quote', async ({ page }) => {
     const crm = new Register(page)
     const login = new Login(page)
     const quote = new QuotePage(page)
