@@ -1,0 +1,20 @@
+[
+    {
+        "subject": "Login Issue",
+        "tasktype": "Bug",
+        "prioritytype": "High",
+        "description": "User is unable to login with valid credentials."
+    },
+    {
+        "subject": "Payment Gateway Error",
+        "tasktype": "Bug",
+        "prioritytype": "High",
+        "description": "Payment is failing at the checkout step for all users."
+    },
+    {
+        "subject": "Add Export Feature",
+        "tasktype": "Bug",
+        "prioritytype": "High",
+        "description": "Need an option to export reports as PDF and Excel."
+    }
+]
