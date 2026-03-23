@@ -1,7 +1,7 @@
 import { test } from "@playwright/test"
-import Register from "../PageObjectModel/register.page"
+import Register from "../PageObjectModel/register.page.ts"
 import createTicket from "../PageObjectModel/ticket.page.ts"
-import Login from "../PageObjectModel/login.page"
+import Login from "../PageObjectModel/login.page.ts"
 
 const BASE_URL = "http://49.249.28.218:8081/TestServer/Build/Small_CRM"
 
