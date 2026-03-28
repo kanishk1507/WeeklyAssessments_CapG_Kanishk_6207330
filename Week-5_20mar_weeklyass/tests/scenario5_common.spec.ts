@@ -11,7 +11,6 @@ test('CRM - Register, Login, Create Tickets and View Tickets', async ({ page }) 
     const login      = new Login(page)
     const ticket     = new createTicket(page)
     const viewticket = new ViewTicketPage(page)
-
     await crm.navi(`${BASE_URL}/registration.php`)
     await crm.login()
     await page.waitForLoadState('domcontentloaded')
@@ -20,14 +19,11 @@ test('CRM - Register, Login, Create Tickets and View Tickets', async ({ page }) 
     await login.loginUser()
     await page.waitForLoadState('domcontentloaded')
     await page.screenshot({ path: 'scenario5_02_login.png' })
-
     await ticket.createMultiple(`${BASE_URL}/create-ticket.php`)
     await page.screenshot({ path: 'scenario5_03_tickets_created.png' })
-
     await viewticket.navi(`${BASE_URL}/view-ticket.php`)
     const ticketCount = await viewticket.viewTickets()
     await viewticket.ss()
-
     expect(ticketCount).toBeGreaterThan(0)
     console.log(`>>> Verified ${ticketCount} ticket(s) are visible in the table`)
   await page.goto(`${BASE_URL}/logout.php`)
